@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --pp-primary: #0f766e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Noto Kufi Arabic", "Cairo", Tahoma, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+input[type="date"],
+input[type="datetime-local"] {
+  direction: ltr;
+  text-align: right;
+}
+
+/* thin scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 99px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
